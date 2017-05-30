@@ -14,3 +14,4 @@
 * The issue is reproducible on Lucy's Windows Surface 2
 * I will be curious to see if the issue persists on the newly ordered Windows Machine
 * Tomorrow I will try and see if I can find an older version of the Kinect v2 SDK that doesn't have this issue
+* Will email Vangos Pterneas about further thoughts on the issue 
