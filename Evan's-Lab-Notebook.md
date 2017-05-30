@@ -7,7 +7,7 @@
 * Find out Unity Beta (5.61f1) does, When installing the Beta, the installer informed me that Unity WebGL player was unable to install correctly 
 * Install Unity Beta 
 * Still doesn't work
-* Create C# stand-alone application 
+* Created C# stand-alone application 
 * Still can't access face tracking, or any part of the SDK from the standalone application
 * I must be missing some preference or setting in either Unity or Visual Studio.  Need to learn more about C# references
 * I was able to find 1-2 people on Google and Stack overflow with a similar issue but it was never resolved
