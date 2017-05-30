@@ -1,1 +1,16 @@
 # 5/30/2017
+* Development Environment Woes
+* Can't access Face tracking portion of the API (necessary for getting Pitch, Yaw, Roll, etc from head)
+* Emailed Microsoft's "Most Valuable Professional" and prolific Kinect Expert Vangos Pterneas 
+* He said I must be targeting the wrong version of .NET, need .NET  4.5+
+* Find out Unity doesn't yet support .NET 4.5
+* Find out Unity Beta (5.61f1) does, When installing the Beta, the installer informed me that Unity WebGL player was unable to install correctly 
+* Install Unity Beta 
+* Still doesn't work
+* Create C# stand-alone application 
+* Still can't access face tracking, or any part of the SDK from the standalone application
+* I must be missing some preference or setting in either Unity or Visual Studio.  Need to learn more about C# references
+* I was able to find 1-2 people on Google and Stack overflow with a similar issue but it was never resolved
+* The issue is reproducible on Lucy's Windows Surface 2
+* I will be curious to see if the issue persists on the newly ordered Windows Machine
+* Tomorrow I will try and see if I can find an older version of the Kinect v2 SDK that doesn't have this issue
