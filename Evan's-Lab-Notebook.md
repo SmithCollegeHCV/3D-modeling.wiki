@@ -1,3 +1,10 @@
+# 5/31/2017
+* Resolved C# reference problems, was due to needing another unity plugin import, found in readme.txt included w/ Kinect plugin files
+* Can now access face tracking portion of the kinect API in unity
+* If we want to access kinect gestures, we also must import the gestures plugin (same location as face tracking plugin)
+* Watched Microsoft Kinect Programming modules, getting a grasp on Kinect Objects and Classes and how they work together
+* It's very Verbose
+
 # 5/30/2017
 * Development Environment Woes
 * Can't access Face tracking portion of the API (necessary for getting Pitch, Yaw, Roll, etc from head)
