@@ -1,3 +1,10 @@
+# 6/01/2017
+Can finally access kinect body data, working on coordinate mapping to "project" 3D coordinates in a 2D context in order to accurately map 3D Models to the 2D color view
+* My body and head are detected sometimes but the position is till zeroed out for some reason.  May be that the frame
+is disposed of too early sometimes?  Need to hunt down this bug
+
+
+
 # 5/31/2017
 * Resolved C# reference problems, was due to needing another unity plugin import, found in readme.txt included w/ Kinect plugin files
 * Can now access face tracking portion of the kinect API in unity
