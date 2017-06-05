@@ -1,3 +1,13 @@
+#6/05/2017
+* Got face tracking data working
+* Now hat rotates accurately with head
+* Added dress which rotates with body 
+* Started testing simulated clothing on the dress.  The result is the stuff of nightmares
+
+#6/02/2017
+* Got accurate coordinate mapping working
+* hat now justifies to body's head
+
 # 6/01/2017
 Can finally access kinect body data, working on coordinate mapping to "project" 3D coordinates in a 2D context in order to accurately map 3D Models to the 2D color view
 * My body and head are detected sometimes but the position is till zeroed out for some reason.  May be that the frame
