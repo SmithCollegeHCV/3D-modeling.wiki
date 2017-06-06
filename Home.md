@@ -10,6 +10,8 @@
 
 * Support for many Kinects?  (3 angle mirror?)
 
+* translate all coordinates for vertical orientation
+
 * Clothing is actually simulated to "flow."
 
 -Can achieve this somewhat using Unity Cloth but the constraints are very tedious.  
