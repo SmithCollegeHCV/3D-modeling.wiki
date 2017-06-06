@@ -5,6 +5,11 @@
 
 ## Long-Term Goals 
 * Properly scaling dress/hat/any jewelry you might have 
+* Understand and implement Kalman filter to smooth out motion for objects
+* Find out detail limit for models that are rigid
+* Explore Unity Clothing Simulation, find out if it is good enough for what we are doing
+* Make clothing "flow" as close to reality as possible.  Unity clothing can collide with spheres, use hidden spheres with 
+mesh renderer turned off so joints have actual effect?  The velocity of the dress moving already does.  
 
 * User Interface/Plans for one, use Kinect Gestures?
 
