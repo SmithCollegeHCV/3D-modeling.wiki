@@ -4,6 +4,7 @@
 * [[Sherri's Lab Notebook]]
 
 ## Long-Term Goals 
+* How to layer images so hands can be in front of "pasted on" clothing
 * Properly scaling dress/hat/any jewelry you might have 
 * Understand and implement Kalman filter to smooth out motion for objects
 * Find out detail limit for models that are rigid
