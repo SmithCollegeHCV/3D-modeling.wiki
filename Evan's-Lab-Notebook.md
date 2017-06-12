@@ -4,7 +4,7 @@
 * Worked on implementing Kalman Filtering into project
 * Investigated using different colliders for realistic fabric simulation using Unity Clothing Simulation 
 
-# 6/09/2017
+# 6/06/2017
 * Started working on solution for "Jittering" of hat/dress
 * Added scaling for hat and dress
 
