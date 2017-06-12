@@ -1,3 +1,13 @@
+#6/07-9/2017
+* Refactored and re-organized code to be maintainable and readable 
+* Watched many lectures and learned about Kalman Filtering 
+* Worked on implementing Kalman Filtering into project
+* Investigated using different colliders for realistic fabric simulation using Unity Clothing Simulation 
+
+#6/09/2017
+* Started working on solution for "Jittering" of hat/dress
+* Added scaling for hat and dress
+
 #6/05/2017
 * Got face tracking data working
 * Now hat rotates accurately with head
