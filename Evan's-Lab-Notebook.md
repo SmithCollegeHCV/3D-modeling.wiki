@@ -1,8 +1,11 @@
+# Week of 6/12
+
 # 6/07-9/2017
 * Refactored and re-organized code to be maintainable and readable 
 * Watched many lectures and learned about Kalman Filtering 
 * Worked on implementing Kalman Filtering into project
 * Investigated using different colliders for realistic fabric simulation using Unity Clothing Simulation 
+> Did you still want to talk about Kalman filtering at some point?
 
 # 6/06/2017
 * Started working on solution for "Jittering" of hat/dress
