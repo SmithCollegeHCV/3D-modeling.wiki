@@ -1,15 +1,20 @@
-#Requirements
+# Requirements
 * Kinect V2
 * Kinect V2 PC Adapter 
-* Windows 8+ (Virtual machines will not work as no virtual machine currently supports DirectX10+,thanks Microsoft)
+* Windows 8+ (Virtual machines will not work as no virtual machine currently supports DirectX10+, thanks Microsoft)
 * At least 1 USB 3.0 port
 * 64-bit (x64) processor, Physical dual-core 3.1 GHz (2 logical cores per physical) or faster processor.
-* 4 GB of RAM.
+* 4 GB of RAM 
 
 # Downloads
-* Kinect V2 SDK https://www.microsoft.com/en-us/download/details.aspx?id=44561
-* 
-
+* [Kinect V2 SDK](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
+* [Unity Game Engine (personal edition is fine)](https://unity3d.com/get-unity/download)
+* [Meshlab](http://www.meshlab.net/#download)
+* [Blender](https://www.blender.org/download/)
+# Resources  
+* [Unity Documentation](https://docs.unity3d.com/Manual/index.html)
+* [Kinect API & SDK documentation](https://msdn.microsoft.com/en-us/library/dn799271.aspx)
+* [Introduction to Unity and C# Tutorial Series] (https://www.youtube.com/watch?v=12Ste_E1Q7g)
 
 # Kinect w/ Unity documentation of code, brief explanations for use of Kinect API 
 * moving forward, direction to take
