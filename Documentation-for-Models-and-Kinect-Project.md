@@ -15,6 +15,7 @@
 * [Unity Documentation](https://docs.unity3d.com/Manual/index.html)
 * [Kinect API & SDK documentation](https://msdn.microsoft.com/en-us/library/dn799271.aspx)
 * [Introduction to Unity and C# Tutorial Series](https://www.youtube.com/watch?v=12Ste_E1Q7g)
+* [Microsoft Video Guide for Kinect V2 Programming (Great background, great resource for understanding)](https://www.youtube.com/watch?v=GPjS0SBtHwY)
 * [evan@evanreilly.com](evan@evanreilly.com) Email me!  I will answer whatever questions you may have to the best of my knowledge.
 # Kinect w/ Unity documentation of code, brief explanations for use of Kinect API 
 * moving forward, direction to take
