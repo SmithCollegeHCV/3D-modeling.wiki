@@ -7,7 +7,7 @@
 * 4 GB of RAM 
 
 # Downloads
-* [Kinect V2 SDK, V1 will not work](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
+* [Kinect V2 SDK (V1 will not work)](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
 * [Unity Game Engine (personal edition is fine)](https://unity3d.com/get-unity/download)
 * [Meshlab](http://www.meshlab.net/#download)
 * [Blender](https://www.blender.org/download/)
