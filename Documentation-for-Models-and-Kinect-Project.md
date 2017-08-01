@@ -16,7 +16,10 @@
 * [Kinect API & SDK documentation](https://msdn.microsoft.com/en-us/library/dn799271.aspx)
 * [Introduction to Unity and C# Tutorial Series](https://www.youtube.com/watch?v=12Ste_E1Q7g)
 * [Microsoft Video Guide for Kinect V2 Programming (Great background, great resource for understanding)](https://www.youtube.com/watch?v=GPjS0SBtHwY)
+* [https://rfilkov.com/2014/08/01/kinect-v2-with-ms-sdk/](https://rfilkov.com/2014/08/01/kinect-v2-with-ms-sdk/)
+** Fantastic kinect v2 Unity Examples in a neat tidy package, includes magic mirror dressing room! Provided free of charge by Rumen Filkov, he provided his Pro Unity package costing $50+ for free upon request (Respect him, do not distribute this unity package, it's intended for educational purposes!)
 * [evan@evanreilly.com](evan@evanreilly.com) Email me!  I will answer whatever questions you may have to the best of my knowledge.
+
 # Kinect w/ Unity documentation of code, brief explanations for use of Kinect API 
 * moving forward, direction to take
 * limitations
